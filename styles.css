@@ -215,20 +215,47 @@ h1 em{
 }
 @keyframes float{0%,100%{translate:0 0}50%{translate:0 -12px}}
 .arch{
-  position:relative;overflow:hidden;aspect-ratio:4/5;
+  position:relative;isolation:isolate;overflow:hidden;aspect-ratio:4/5;
   border-radius:50% 50% 10px 10px / 38% 38% 10px 10px;
   background:var(--paper-2);
   box-shadow:0 40px 80px -30px rgba(43,29,22,.45),0 0 0 1px rgba(43,29,22,.08);
 }
+.arch::before{
+  content:"";position:absolute;inset:0;z-index:1;pointer-events:none;
+  background:radial-gradient(ellipse 34% 18% at 50% 35%,rgba(255,231,184,.25),transparent 76%);
+  mix-blend-mode:screen;animation:foam-glow 5.4s ease-in-out infinite;
+}
+@keyframes foam-glow{0%,100%{opacity:.38;scale:1}50%{opacity:.76;scale:1.08}}
 .arch img{
   width:100%;height:100%;object-fit:cover;object-position:center 30%;
-  --img-scale:calc(1.06 + var(--photo-pan,0) * .08);
-  transform:translate3d(0,calc(var(--photo-pan,0) * -16px),0) scale(var(--img-scale));
+  --img-scale:calc(1.06 + var(--photo-pan,0) * .12);
+  transform:translate3d(0,calc(var(--photo-pan,0) * -24px),0) scale(var(--img-scale));
   transition:transform 1.2s var(--ease);will-change:transform;
 }
-.hero-photo:hover .arch img{--img-scale:calc(1.11 + var(--photo-pan,0) * .08)}
+.hero-photo:hover .arch img{--img-scale:calc(1.11 + var(--photo-pan,0) * .12)}
+.photo-steam{position:absolute;inset:0;z-index:3;width:100%;height:100%;pointer-events:none;overflow:visible}
+.photo-steam .steam{
+  fill:none;stroke:rgba(255,249,236,.88);stroke-width:2.4;stroke-linecap:round;
+  stroke-dasharray:128;stroke-dashoffset:128;opacity:0;
+  filter:drop-shadow(0 0 4px rgba(255,232,196,.68));
+  animation:steam-trace 4.8s cubic-bezier(.42,0,.58,1) infinite;
+}
+.photo-steam .steam-two{animation-delay:1.35s;stroke-width:2}
+.photo-steam .steam-three{animation-delay:2.55s;stroke-width:1.7}
+@keyframes steam-trace{
+  0%{stroke-dashoffset:128;opacity:0;transform:translateY(14px)}
+  22%{opacity:.72}
+  68%{stroke-dashoffset:0;opacity:.55;transform:translateY(-2px)}
+  100%{stroke-dashoffset:-60;opacity:0;transform:translateY(-19px)}
+}
+.photo-sheen{
+  position:absolute;inset:-20% -55%;z-index:2;pointer-events:none;opacity:.56;
+  background:linear-gradient(108deg,transparent 45%,rgba(255,240,211,.04) 48%,rgba(255,243,221,.36) 51%,rgba(255,240,211,.05) 54%,transparent 58%);
+  mix-blend-mode:screen;transform:translateX(-72%);animation:coffee-sheen 8.5s ease-in-out infinite;
+}
+@keyframes coffee-sheen{0%,16%{transform:translateX(-72%)}54%,100%{transform:translateX(72%)}}
 .arch-veil{
-  position:absolute;inset:0;pointer-events:none;
+  position:absolute;inset:0;z-index:4;pointer-events:none;
   background:linear-gradient(180deg,rgba(43,29,22,.16) 0%,transparent 26%,transparent 72%,rgba(43,29,22,.18) 100%);
 }
 .hero-photo::before{
@@ -806,4 +833,6 @@ html:not(.js) .house-body [data-step]{opacity:1;transform:none}
   .coffee-orbit{rotate:0deg}
   .coffee-stage{transform:none}
   .coffee-vapor{display:none}
+  .photo-steam,.photo-sheen,.arch::before{display:none}
+  .arch img{transform:scale(1.06);will-change:auto}
 }

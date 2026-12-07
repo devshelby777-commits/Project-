@@ -12,7 +12,7 @@ Site responsivo do Bombacafé Gourmet, cafeteria temática na Rua Anita Garibald
 
 ## Movimento
 
-A foto principal do cappuccino é revelada ao abrir o site, flutua de leve e muda o enquadramento ao rolar o hero. O cursor inclina a moldura em telas com ponteiro; a xícara ilustrativa ganha vapor e acompanha a rolagem na seção “A casa”. O restante do site usa parallax, títulos revelados, faixa responsiva ao scroll, cartões empilhados e mapa revelado. As animações respeitam `prefers-reduced-motion`.
+A foto principal do cappuccino ganha uma entrada em máscara, vapor animado sobre a espuma, um reflexo quente que atravessa a imagem e um avanço suave do enquadramento conforme o hero sai de cena. O cursor inclina a moldura em telas com ponteiro; a xícara ilustrativa também flutua, solta vapor e acompanha a rolagem na seção “A casa”. O restante do site usa parallax, títulos revelados, faixa responsiva ao scroll, cartões empilhados e mapa revelado. As animações respeitam `prefers-reduced-motion`.
 
 ## Desenvolvimento
 
