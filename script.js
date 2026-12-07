@@ -256,6 +256,7 @@
   addScene(hero, r => {
     const p = clamp(-r.top / (r.height * 0.95));
     hero.style.setProperty('--hp', p.toFixed(3));
+    hero.style.setProperty('--photo-pan', p.toFixed(3));
   });
 
   const house = $('[data-scene="house"]');

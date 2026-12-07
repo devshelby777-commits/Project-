@@ -1,24 +1,19 @@
-# TODO — Bombacafé
+# TODO — Bombacafé Gourmet
 
-## Conteúdo real, marca e avisos — concluído
+## Conteúdo do site — concluído
 
-- Apresentar o Bombacafé Gourmet com endereço, informações verificadas e identidade visual editorial em creme, espresso e vermelho, usando Fraunces, Instrument Sans e DM Mono.
-- Exibir a foto oficial com crédito; manter avisos de proposta independente, possível mudança de dados e necessidade de confirmar autorização da imagem antes de publicação comercial.
-- Não inventar informação comercial, endereço, horário, nota, preço, história ou serviço.
+- Apresentar Bombacafé Gourmet com endereço, canais de contato, horários, localização e informações comerciais verificadas; manter texto conciso e orientar o visitante para o catálogo oficial.
+- Remover a identificação de “proposta demonstrativa”, a data da publicação antiga e o link de publicação original; substituir a palavra de fundo FUNDABOM por BOMBACAFÉ e explicar no texto que Fundabom é a Fundação de Apoio ao Corpo de Bombeiros.
+- Não inventar preços, avaliações, disponibilidade, história, serviços ou afiliação oficial não confirmada.
+- Manter crédito discreto da foto e aviso de autorização comercial, pois a permissão para reutilizar a foto ainda precisa ser confirmada com o estabelecimento.
 
-## Movimento visual de scroll e xícara 3D — concluído
+## Animação e responsividade — concluído
 
-- Criar uma experiência responsiva com animações guiadas pelo scroll: parallax no hero, seção da casa fixada com título revelado por palavras, ticker que reage à direção e velocidade do scroll e cartões de menu empilhados.
-- Integrar uma ilustração própria de xícara de café 3D em PNG transparente, com movimento e profundidade; tratá-la como ilustração, não como foto de produto real.
-- Preservar suporte a `prefers-reduced-motion` e interações sem bloquear conteúdo em dispositivos móveis.
+- Preservar a xícara 3D PNG com movimento, vapor e resposta ao scroll.
+- Revelar a foto principal do cappuccino na entrada e deslocar suavemente o enquadramento com o scroll, sem bloquear conteúdo e respeitando `prefers-reduced-motion`.
+- Manter navegação móvel, horários em tempo real e links funcionais de contato, mapa, Instagram e catálogo.
 
-## Horários e descoberta da casa — concluído
+## Entrega — concluído
 
-- Exibir status de funcionamento calculado em tempo real no fuso de São Paulo e destacar o dia atual no quadro semanal de horários.
-- Facilitar contato e visita com links para WhatsApp e catálogo, telefone, Instagram oficial, rota e ficha do Google Maps, além da ação de copiar o endereço.
-- Incorporar um mapa OpenStreetMap com marcador da cafeteria e apresentar links de navegação no Google Maps.
-
-## Prévia gerenciada e entrega no repositório — concluído
-
-- Disponibilizar a landing page funcional no Preview gerenciado deste projeto, com a rota `/` declarada em `/manus-routes.json`.
-- Entregar um ZIP completo do site e substituir os arquivos de conteúdo anteriores no repositório `devshelby777-commits/Project-`, preservando o histórico Git existente.
+- Preservar o projeto funcional no preview gerenciado e a configuração de publicação estática em `dist/`.
+- Atualizar o pacote ZIP completo e os arquivos do projeto; salvar o checkpoint no repositório canônico do WebDev e sincronizar os fontes no repositório `devshelby777-commits/Project-`.
