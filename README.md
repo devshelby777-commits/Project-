@@ -29,3 +29,5 @@ Endereço, telefone, canais, horário e os destaques do cardápio estão descrit
 A foto do cappuccino veio do perfil oficial. Obtenha autorização do Bombacafé para o uso comercial da imagem antes de vender/entregar uma versão final. A xícara PNG é uma ilustração, não uma fotografia de produto.
 
 “Fundabom” é a Fundação de Apoio ao Corpo de Bombeiros; a cafeteria fica no térreo do edifício, segundo a Prefeitura de São Paulo e a própria Fundação.
+- `assets/cappuccino-oficial.jpg` — foto do perfil oficial do Bombacafé.
+- `assets/bombacafe-logo.png` — emblema enviado pelo usuário, preparado para uso futuro; ainda não substitui os elementos gráficos atuais do site.
