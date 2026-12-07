@@ -10,7 +10,7 @@
 ## Animação e responsividade — concluído
 
 - Preservar a xícara 3D PNG com movimento, vapor e resposta ao scroll.
-- Usar a foto do cappuccino como fundo fotográfico em tela cheia no topo, atrás do texto “Sé · Centro Histórico · São Paulo”, sem campo ou painel branco, com tratamento elegante e minimalista e contraste para manter a leitura.
+- Usar a foto do cappuccino como fundo fotográfico em tela cheia no topo, atrás do texto “Sé · Centro Histórico · São Paulo”, sem campo ou painel branco, com tratamento elegante e minimalista e contraste para manter a leitura; enquadrar para mostrar “O Café dos Heróis” impresso na imagem e valorizar a foto com uma imagem mais luminosa.
 - Revelar a foto principal do cappuccino na entrada, animar o vapor sobre a espuma e um reflexo quente sobre a imagem, e deslocar suavemente o enquadramento com o scroll, sem bloquear conteúdo e respeitando `prefers-reduced-motion`.
 - Manter navegação móvel, horários em tempo real e links funcionais de contato, mapa, Instagram e catálogo.
 

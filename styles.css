@@ -233,13 +233,13 @@ h1 em{
 }
 @keyframes foam-glow{0%,100%{opacity:.38;scale:1}50%{opacity:.76;scale:1.08}}
 .arch img{
-  width:100%;height:100%;object-fit:cover;object-position:center 57%;
-  --img-scale:calc(1.06 + var(--photo-pan,0) * .12);
+  width:100%;height:100%;object-fit:cover;object-position:center top;
+  --img-scale:calc(1.02 + var(--photo-pan,0) * .08);
   transform:translate3d(0,calc(var(--photo-pan,0) * -18px),0) scale(var(--img-scale));
-  filter:brightness(.76) saturate(.82);
+  filter:brightness(.92) saturate(.94) contrast(1.06);
   transition:transform 1.2s var(--ease);will-change:transform;
 }
-.hero-photo:hover .arch img{--img-scale:calc(1.06 + var(--photo-pan,0) * .12)}
+.hero-photo:hover .arch img{--img-scale:calc(1.02 + var(--photo-pan,0) * .08)}
 .photo-steam{position:absolute;inset:0;z-index:3;width:100%;height:100%;pointer-events:none;overflow:visible}
 .photo-steam .steam{
   fill:none;stroke:rgba(255,249,236,.88);stroke-width:2.4;stroke-linecap:round;

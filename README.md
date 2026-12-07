@@ -12,7 +12,7 @@ Site responsivo do Bombacafé Gourmet, cafeteria temática na Rua Anita Garibald
 
 ## Movimento
 
-A foto oficial do cappuccino cobre o hero de ponta a ponta e fica atrás do texto, sem painel branco; a sobreposição escura mantém a leitura e um acento sálvia discreto dialoga com a referência visual recebida. A foto ganha entrada em máscara, vapor animado sobre a espuma, reflexo quente e deslocamento suave do enquadramento conforme o hero sai de cena. A xícara ilustrativa também flutua, solta vapor e acompanha a rolagem na seção “A casa”. O restante do site usa parallax, títulos revelados, faixa responsiva ao scroll, cartões empilhados e mapa revelado. As animações respeitam `prefers-reduced-motion`.
+A foto oficial do cappuccino cobre o hero de ponta a ponta e fica atrás do texto, sem painel branco; a sobreposição escura mantém a leitura e um acento sálvia discreto dialoga com a referência visual recebida. O enquadramento agora prioriza o lettering “O Café dos Heróis” na parte superior, com mais luminosidade, cor e contraste. A foto ganha entrada em máscara, vapor animado sobre a espuma, reflexo quente e deslocamento suave do enquadramento conforme o hero sai de cena. A xícara ilustrativa também flutua, solta vapor e acompanha a rolagem na seção “A casa”. O restante do site usa parallax, títulos revelados, faixa responsiva ao scroll, cartões empilhados e mapa revelado. As animações respeitam `prefers-reduced-motion`.
 
 ## Desenvolvimento
 
