@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f2ece1">
+<title>Bombacafé — O café dos heróis · Sé, São Paulo</title>
+<meta name="description" content="Bombacafé Gourmet, cafeteria temática no térreo da Fundabom, na Sé. Endereço, horário, mapa, catálogo no WhatsApp e Instagram oficial.">
+<meta property="og:title" content="Bombacafé — O café dos heróis">
+<meta property="og:description" content="Uma pausa de café no térreo da Fundabom, entre a Praça da Sé e o quartel histórico do Corpo de Bombeiros.">
+<meta property="og:image" content="assets/cappuccino-oficial.jpg">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23f2ece1'/%3E%3Cpath d='M16 5c4 5 6 8.5 6 12a6 6 0 0 1-12 0c0-3.5 2-7 6-12z' fill='%23a52f26'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Instrument+Sans:ital,wght@0,400..700;1,400..600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js" defer></script>
+<script src="script.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<div class="grain" aria-hidden="true"></div>
+<div class="progress" aria-hidden="true"><i data-progress></i><b></b></div>
+<div class="cursor" aria-hidden="true"><span class="cursor-dot"></span><span class="cursor-ring"></span></div>
+
+<header class="site-head" id="topo">
+  <div class="wrap head-inner">
+    <a class="brand" href="#inicio" aria-label="Bombacafé, início">
+      <span class="brand-flame" aria-hidden="true">
+        <svg viewBox="0 0 40 46" role="presentation"><path d="M20 2c6 7.5 12.5 14 12.5 22.5A12.5 12.5 0 0 1 20 37a12.5 12.5 0 0 1-12.5-12.5C7.5 16 14 9.5 20 2Z"/><path d="M20 21c2.6 3.2 5 5.8 5 9.2a5 5 0 0 1-10 0c0-3.4 2.4-6 5-9.2Z" class="flame-core"/></svg>
+      </span>
+      <span class="brand-word">BOMBA<em>CAFÉ</em><small>O café dos heróis</small></span>
+    </a>
+
+    <p class="status" data-status aria-live="polite">
+      <span class="status-dot" aria-hidden="true"></span>
+      <span class="status-text">Consultando horário…</span>
+    </p>
+
+    <button class="nav-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu">
+      <span></span><span></span>
+    </button>
+
+    <nav class="site-nav" id="menu" aria-label="Navegação principal">
+      <a href="#casa" data-nav="casa">A casa</a>
+      <a href="#balcao" data-nav="balcao">Balcão</a>
+      <a href="#visita" data-nav="visita">Visita</a>
+      <a class="nav-cta" href="https://wa.me/c/5511949670193" target="_blank" rel="noopener noreferrer">Catálogo <span aria-hidden="true">↗</span></a>
+    </nav>
+  </div>
+</header>
+
+<main id="conteudo">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="inicio" aria-labelledby="hero-title" data-scene="hero">
+    <div class="hero-wash" aria-hidden="true"></div>
+    <div class="hero-ring" aria-hidden="true"></div>
+
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-rule"></span>Sé · Centro Histórico · São Paulo</p>
+        <h1 id="hero-title" data-split>O café <em>dos heróis.</em></h1>
+        <p class="lead">No térreo da Fundabom, entre a Praça da Sé e o quartel histórico do Corpo de Bombeiros, o Bombacafé é uma pausa no meio da rotina de quem atravessa o Centro.</p>
+
+        <div class="hero-actions">
+          <a class="btn btn-dark" href="https://wa.me/c/5511949670193" target="_blank" rel="noopener noreferrer">
+            Abrir catálogo <span aria-hidden="true">↗</span>
+          </a>
+          <a class="btn btn-line" href="https://www.google.com/maps/search/?api=1&amp;query=Bombacaf%C3%A9%2C%20Rua%20Anita%20Garibaldi%2C%2025%2C%20S%C3%A9%2C%20S%C3%A3o%20Paulo" target="_blank" rel="noopener noreferrer">
+            Traçar rota
+          </a>
+        </div>
+
+        <p class="status hero-status" data-status aria-live="polite">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span class="status-text">Consultando horário…</span>
+        </p>
+
+        <dl class="hero-facts">
+          <div>
+            <dt>Endereço</dt>
+            <dd>Rua Anita Garibaldi, 25<br><span>Sé · CEP 01018-020</span></dd>
+          </div>
+          <div>
+            <dt>Google Maps</dt>
+            <dd>4,6 <span class="star" aria-hidden="true">★</span><br><span>312 avaliações</span></dd>
+          </div>
+          <div>
+            <dt>Funcionamento</dt>
+            <dd data-today-hours>Seg–sex · 8h30–17h30<br><span>Sáb e dom · fechado</span></dd>
+          </div>
+        </dl>
+      </div>
+
+      <figure class="hero-photo" data-tilt>
+        <span class="photo-plate" aria-hidden="true">Nº 25</span>
+        <div class="arch">
+          <img src="assets/cappuccino-oficial.jpg" width="480" height="640" alt="Cappuccino com chantilly servido na xícara do Bombacafé, com o emblema da casa." fetchpriority="high">
+          <span class="arch-veil" aria-hidden="true"></span>
+        </div>
+        <figcaption>
+          <span>Cappuccino com chantilly</span>
+          <a href="https://www.instagram.com/bombacafeoficial/p/DdYUV7eNMsP/" target="_blank" rel="noopener noreferrer">Foto do perfil oficial ↗</a>
+        </figcaption>
+      </figure>
+    </div>
+
+    <div class="hero-side" aria-hidden="true"><span>SÉ</span><i></i><span>SP</span></div>
+  </section>
+
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker-track">
+      <span>O café dos heróis</span><b>✳</b><span>Rua Anita Garibaldi, 25</span><b>✳</b><span>Sé · São Paulo</span><b>✳</b><span>4,6 no Google</span><b>✳</b><span>Seg a sex · 8h30–17h30</span><b>✳</b>
+      <span>O café dos heróis</span><b>✳</b><span>Rua Anita Garibaldi, 25</span><b>✳</b><span>Sé · São Paulo</span><b>✳</b><span>4,6 no Google</span><b>✳</b><span>Seg a sex · 8h30–17h30</span><b>✳</b>
+    </div>
+  </div>
+
+  <!-- ============ A CASA (cena fixada) ============ -->
+  <section class="house" id="casa" aria-labelledby="house-title" data-scene="house">
+    <div class="house-sticky">
+      <div class="house-ghost" aria-hidden="true"><span data-ghost>FUNDABOM</span></div>
+      <div class="house-halo" aria-hidden="true"></div>
+
+      <div class="wrap house-inner">
+        <div class="kicker"><span class="kicker-num">01</span><span class="kicker-line"></span>A casa<span class="kicker-tag">Sé · São Paulo</span></div>
+
+        <div class="house-grid">
+          <div class="house-main">
+            <h2 id="house-title" data-words>Um café no térreo da Fundabom, no meio do <em>Centro.</em></h2>
+            <div class="house-body">
+              <p data-step="0">O Bombacafé fica na Rua Anita Garibaldi, 25, no térreo da Fundabom — a poucos passos da Praça da Sé e junto ao quartel histórico do Corpo de Bombeiros. É daí que vem o nome: a casa é temática, e a temática é a vizinhança.</p>
+              <p data-step="1">A Secretaria Municipal de Turismo de São Paulo cita a cafeteria temática do edifício em publicação sobre o Centro. O que está escrito aqui veio dessa fonte, da ficha do Google Maps e do perfil oficial no Instagram — sem história inventada.</p>
+              <a class="link-light" data-step="2" href="https://prefeitura.sp.gov.br/turismo/w/noticias/335113" target="_blank" rel="noopener noreferrer">Ler a publicação da Secretaria de Turismo ↗</a>
+            </div>
+          </div>
+
+          <aside class="house-note" aria-label="Localização da casa">
+            <div class="coffee-stage" aria-hidden="true">
+              <span class="coffee-orbit"></span>
+              <span class="coffee-vapor vapor-a"></span><span class="coffee-vapor vapor-b"></span>
+              <img class="coffee-3d" src="assets/cafe-3d.png" width="827" height="1250" alt="" loading="lazy">
+              <span class="coffee-shadow"></span>
+            </div>
+            <p class="note-line">Fundabom</p>
+            <p class="note-text">Térreo do edifício, ao lado do quartel dos Bombeiros.</p>
+            <span class="note-cap">RUA ANITA GARIBALDI, 25 · SÉ</span>
+          </aside>
+        </div>
+
+        <div class="house-foot" aria-hidden="true">
+          <span class="hf-num">01</span>
+          <span class="hf-line"><i data-house-bar></i></span>
+          <span class="hf-label">A casa</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ BALCÃO ============ -->
+  <section class="counter" id="balcao" aria-labelledby="counter-title">
+    <div class="wrap">
+      <div class="kicker reveal"><span class="kicker-num">02</span><span class="kicker-line"></span>No balcão</div>
+
+      <div class="counter-head">
+        <h2 id="counter-title" class="reveal" data-split>Café, doce e<br>uma pausa.</h2>
+        <p class="reveal">A ficha do Google Maps destaca três itens. O cardápio completo — opções, tamanhos e disponibilidade do dia — fica no catálogo oficial do WhatsApp.</p>
+      </div>
+
+      <ol class="menu">
+        <li class="menu-row reveal" style="--i:0">
+          <span class="menu-num">01</span>
+          <div class="menu-body">
+            <p class="menu-type">Clássico do balcão</p>
+            <h3>Café espresso</h3>
+          </div>
+          <p class="menu-note">Curto, quente, do jeito que o Centro pede às oito e meia da manhã.</p>
+          <a class="menu-link" href="https://wa.me/c/5511949670193" target="_blank" rel="noopener noreferrer">Ver no catálogo <span aria-hidden="true">↗</span></a>
+        </li>
+        <li class="menu-row reveal" style="--i:1">
+          <span class="menu-num">02</span>
+          <div class="menu-body">
+            <p class="menu-type">Para ficar mais um pouco</p>
+            <h3>Café com leite</h3>
+          </div>
+          <p class="menu-note">A versão para sentar, abrir o notebook ou esperar a chuva passar.</p>
+          <a class="menu-link" href="https://wa.me/c/5511949670193" target="_blank" rel="noopener noreferrer">Ver no catálogo <span aria-hidden="true">↗</span></a>
+        </li>
+        <li class="menu-row reveal" style="--i:2">
+          <span class="menu-num">03</span>
+          <div class="menu-body">
+            <p class="menu-type">Um doce para acompanhar</p>
+            <h3>Trufas</h3>
+          </div>
+          <p class="menu-note">O doce que a ficha do Maps cita junto com o café.</p>
+          <a class="menu-link" href="https://wa.me/c/5511949670193" target="_blank" rel="noopener noreferrer">Ver no catálogo <span aria-hidden="true">↗</span></a>
+        </li>
+      </ol>
+
+      <div class="counter-foot reveal">
+        <p>Sem preços nesta página: valores e disponibilidade mudam, e o catálogo é a fonte atualizada.</p>
+        <a class="btn btn-dark" href="https://wa.me/c/5511949670193" target="_blank" rel="noopener noreferrer">Catálogo no WhatsApp <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ INSTAGRAM ============ -->
+  <section class="social" aria-labelledby="social-title">
+    <div class="wrap social-inner">
+      <div class="social-card reveal" data-scene="social">
+        <span class="social-tag">@bombacafeoficial</span>
+        <h2 id="social-title" data-split>A casa publica<br>no próprio perfil.</h2>
+        <p>Fotos e vídeos do dia a dia, publicados por quem está atrás do balcão. É por lá que se vê o que entrou na vitrine esta semana.</p>
+        <div class="social-actions">
+          <a class="btn btn-cream" href="https://www.instagram.com/bombacafeoficial/" target="_blank" rel="noopener noreferrer">Ver Instagram <span aria-hidden="true">↗</span></a>
+          <a class="link-cream" href="https://www.instagram.com/bombacafeoficial/reels/" target="_blank" rel="noopener noreferrer">Reels do perfil ↗</a>
+        </div>
+        <span class="social-ring" aria-hidden="true"></span>
+      </div>
+
+      <div class="social-side reveal">
+        <p class="social-quote" data-quote>“O café dos heróis”</p>
+        <p class="social-small">É a assinatura pública da casa — a mesma que aparece no emblema da xícara e na bio do perfil.</p>
+        <div class="social-post">
+          <img src="assets/cappuccino-oficial.jpg" width="480" height="640" alt="Cappuccino com chantilly do Bombacafé." loading="lazy">
+          <div>
+            <span class="social-post-date">Publicado em 17 set 2026</span>
+            <a href="https://www.instagram.com/bombacafeoficial/p/DdYUV7eNMsP/" target="_blank" rel="noopener noreferrer">Abrir a publicação original ↗</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ VISITA ============ -->
+  <section class="visit" id="visita" aria-labelledby="visit-title">
+    <div class="wrap">
+      <div class="kicker reveal"><span class="kicker-num">03</span><span class="kicker-line"></span>Como chegar</div>
+
+      <div class="visit-head">
+        <h2 id="visit-title" class="reveal" data-split>A gente se encontra&nbsp;<em>por lá.</em></h2>
+        <p class="reveal">Fica a poucos minutos a pé da estação Sé do metrô. Confirme horário e cardápio nos canais da casa antes de sair.</p>
+      </div>
+
+      <div class="visit-grid">
+        <div class="card reveal">
+          <div class="card-top">
+            <p class="card-label">Bombacafé Gourmet</p>
+            <button class="copy-btn" type="button" data-copy="Rua Anita Garibaldi, 25 — Sé, São Paulo — SP, 01018-020">Copiar endereço</button>
+          </div>
+          <address>Rua Anita Garibaldi, 25<br>Sé · São Paulo — SP<br><span>CEP 01018-020</span></address>
+
+          <dl class="hours" data-hours>
+            <div data-day="1"><dt>Segunda</dt><dd>8h30–17h30</dd></div>
+            <div data-day="2"><dt>Terça</dt><dd>8h30–17h30</dd></div>
+            <div data-day="3"><dt>Quarta</dt><dd>8h30–17h30</dd></div>
+            <div data-day="4"><dt>Quinta</dt><dd>8h30–17h30</dd></div>
+            <div data-day="5"><dt>Sexta</dt><dd>8h30–17h30</dd></div>
+            <div data-day="6"><dt>Sábado</dt><dd>Fechado</dd></div>
+            <div data-day="0"><dt>Domingo</dt><dd>Fechado</dd></div>
+          </dl>
+
+          <ul class="contact">
+            <li><span>Telefone / WhatsApp</span><a href="tel:+5511949670193">(11) 94967-0193</a></li>
+            <li><span>Instagram</span><a href="https://www.instagram.com/bombacafeoficial/" target="_blank" rel="noopener noreferrer">@bombacafeoficial</a></li>
+            <li><span>Google Maps</span><span>4,6 ★ · 312 avaliações</span></li>
+          </ul>
+
+          <div class="card-actions">
+            <a class="btn btn-dark" href="https://www.google.com/maps/search/?api=1&amp;query=Bombacaf%C3%A9%2C%20Rua%20Anita%20Garibaldi%2C%2025%2C%20S%C3%A9%2C%20S%C3%A3o%20Paulo" target="_blank" rel="noopener noreferrer">Abrir no Maps ↗</a>
+            <a class="btn btn-line" href="https://wa.me/5511949670193?text=Ol%C3%A1%21%20Vi%20o%20site%20e%20queria%20saber%20mais%20sobre%20o%20Bombacaf%C3%A9." target="_blank" rel="noopener noreferrer">Chamar no WhatsApp ↗</a>
+          </div>
+        </div>
+
+        <div class="map reveal" data-scene="map">
+          <iframe title="Mapa do Bombacafé na Rua Anita Garibaldi, 25, Sé, São Paulo" src="https://www.openstreetmap.org/export/embed.html?bbox=-46.6370%2C-23.5550%2C-46.6285%2C-23.5495&amp;layer=mapnik&amp;marker=-23.5521285%2C-46.6325363" loading="lazy"></iframe>
+          <div class="map-foot">
+            <span>Praça da Sé a pé · metrô Sé · mapa © OpenStreetMap</span>
+            <a href="https://www.google.com/maps/place/Bombacaf%C3%A9/@-23.5521285,-46.6325363,17z/data=!3m1!4b1!4m6!3m5!1s0x94ce593e08f265dd:0x73332a8c89cb6849!8m2!3d-23.5521285!4d-46.6325363!16s%2Fg%2F11nxr_nvy9?entry=ttu" target="_blank" rel="noopener noreferrer">Ficha no Google Maps ↗</a>
+          </div>
+        </div>
+      </div>
+
+      <p class="fineprint reveal">Horário, avaliação e número de avaliações foram consultados em 06/12/2026 e podem mudar. Confirme na ficha do Google Maps e nos canais oficiais antes de publicar ou de sair de casa.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap foot-inner">
+    <div class="foot-brand">
+      <span class="brand-word">BOMBA<em>CAFÉ</em></span>
+      <p>Proposta demonstrativa independente.<br>Não é um canal oficial do Bombacafé.</p>
+    </div>
+    <div class="foot-notes">
+      <p>Foto principal: publicação de <a href="https://www.instagram.com/bombacafeoficial/p/DdYUV7eNMsP/" target="_blank" rel="noopener noreferrer">@bombacafeoficial</a> (17/09/2026). A autorização de uso deve ser confirmada com o estabelecimento antes de qualquer publicação comercial.</p>
+      <p>Dados consultados em 06/12/2026: ficha do Google Maps, perfil oficial no Instagram e publicação da Secretaria Municipal de Turismo de São Paulo.</p>
+    </div>
+    <a class="foot-top" href="#topo">Voltar ao topo ↑</a>
+  </div>
+  <div class="foot-mega" aria-hidden="true"><span data-mega>BOMBACAFÉ</span></div>
+</footer>
+
+<div class="toast" role="status" aria-live="polite" data-toast></div>
+</body>
+</html>
